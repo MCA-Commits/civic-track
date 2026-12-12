@@ -207,12 +207,4 @@ Open the local URL displayed in the terminal to access the application.
 
 CivicTrack is being developed as a full-stack web application using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
 
-## Author
 
-**Nivetha S.**
-
-MCA Postgraduate
-
-## License
-
-This project is developed for academic and educational purposes.
