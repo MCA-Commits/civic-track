@@ -8,6 +8,7 @@ import ReportIssue from "./pages/ReportIssue.jsx";
 import MyReports from "./pages/MyReports.jsx";
 import Explore from "./pages/Explore.jsx";
 import Admin from "./pages/Admin.jsx";
+import ReportsAnalytics from "./pages/ReportsAnalytics.jsx";
 
 function PrivateRoute({ children, admin = false }) {
   const { user } = useAuth();
@@ -24,5 +25,7 @@ export default function App() {
     <Route path="/explore" element={<PrivateRoute><Explore /></PrivateRoute>} />
     <Route path="/admin" element={<PrivateRoute admin><Admin /></PrivateRoute>} />
     <Route path="*" element={<Navigate to="/" replace />} />
+    <Route path="/analytics" element={<PrivateRoute><Explore/></PrivateRoute>} />
+    <Route path="/admin" element={<PrivateRoute admin><Admin/></PrivateRoute>} />
   </Routes></>;
 }
